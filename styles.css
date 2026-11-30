@@ -27,3 +27,13 @@
 .project-video-details>summary{cursor:pointer;color:var(--accent);font-weight:600;line-height:1.55;padding:5px 0;overflow-wrap:anywhere}
 .project-video-details>figure{margin:7px 0 0}
 .project-video-details>summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* V16: optional institution logos; unmarked timeline items retain their original layout. */
+.timeline-item:has(> .institution-logo){grid-template-columns:56px minmax(0,1fr) 158px;column-gap:16px}
+.timeline-item > .institution-logo{display:block;width:56px;height:56px;object-fit:contain;object-position:center;align-self:start}
+@media(max-width:850px){
+  .timeline-item:has(> .institution-logo){grid-template-columns:48px minmax(0,1fr);gap:2px 12px}
+  .timeline-item > .institution-logo{width:48px;height:48px;grid-column:1;grid-row:1/span 2}
+  .timeline-item:has(> .institution-logo)>div{grid-column:2;grid-row:2}
+  .timeline-item:has(> .institution-logo)>time{grid-column:2;grid-row:1;text-align:left}
+}
