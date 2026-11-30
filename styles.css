@@ -3,3 +3,21 @@
 @media(max-width:850px){.layout{gap:35px;grid-template-columns:185px minmax(0,1fr);padding-top:44px}.header-inner{padding-inline:24px}nav{gap:15px}.portrait{aspect-ratio:4/5}.timeline-item{grid-template-columns:1fr;gap:2px}time{text-align:left;grid-row:1;font-size:12px}}
 @media(max-width:620px){html{scroll-padding-top:105px}.site-header{position:sticky}.header-inner{flex-direction:column;align-items:flex-start;gap:7px;padding:12px 20px}nav{gap:8px 16px}nav a{font-size:12px}.layout{display:block;padding:27px 20px 20px}.profile{position:static;display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:start;margin-bottom:32px}.portrait{aspect-ratio:4/5}.profile-name{margin:0 0 4px;font-size:18px}.profile-role{font-size:12px}.location{font-size:12px;margin:7px 0}.contact-links{display:flex;flex-wrap:wrap;gap:7px 12px}.contact-links a{font-size:12px}.contact-links svg{width:13px;height:13px}.contact-links .cv-link{margin:0}.lead{font-size:18px}h1{font-size:36px}.research-grid{grid-template-columns:1fr}.content section{padding:24px 0}.publication{grid-template-columns:38px 1fr;gap:10px}.pub-year{font-size:12px}h2{font-size:23px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.site-header,.contact-links,footer,.skip-link{display:none}.layout{display:block;padding:0;max-width:none}.profile{position:static;display:none}.content section{break-inside:avoid}.research-grid article{background:none}a{color:inherit}}
+
+/* Research projects — same typography and palette as the existing homepage. */
+.research-project{padding:17px 0 20px;border-bottom:1px solid var(--line)}
+.research-project:first-of-type{padding-top:0}
+.research-project:last-of-type{border-bottom:0;padding-bottom:0}
+.research-project h3{font-size:17px;margin:0 0 5px}
+.project-meta{font-size:13px;color:var(--muted);margin:0 0 9px}
+.project-description,.project-detail-body p{font-size:14px;line-height:1.65;margin:0 0 9px}
+.project-details{margin:10px 0;color:var(--muted);font-size:14px}
+.project-details summary{cursor:pointer;color:var(--accent);font-weight:600;width:fit-content}
+.project-detail-body{margin-top:8px;padding-left:12px;border-left:2px solid var(--line)}
+.project-media{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:12px 0}
+.project-media:empty{display:none}
+.project-media figure{margin:0;min-width:0}
+.project-media img,.project-media video{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;border:1px solid var(--line);border-radius:6px;background:var(--soft)}
+.project-media figcaption p{font-size:13px;line-height:1.5;color:var(--muted);margin:5px 0 0}
+.research-project .paper-links{margin-top:8px}
+@media print{.project-media video{display:none}.project-details{break-inside:avoid}}
