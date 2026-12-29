@@ -37,20 +37,3 @@
   .timeline-item:has(> .institution-logo)>div{grid-column:2;grid-row:2}
   .timeline-item:has(> .institution-logo)>time{grid-column:2;grid-row:1;text-align:left}
 }
-
-/* V21: sidebar news; let the whole sidebar scroll with the document when news is present. */
-.profile:has(> .recent-news:not([hidden])){position:static}
-.recent-news[hidden]{display:none!important}
-.recent-news{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);min-width:0}
-.recent-news h2{font-size:17px;letter-spacing:-.25px;margin:0 0 14px}
-.news-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
-.news-item{display:grid;gap:2px;min-width:0}
-.news-item time{font-size:11px;line-height:1.4;font-weight:650;color:var(--accent);text-align:left;padding:0}
-.news-text{font-size:13px;line-height:1.55;color:var(--ink);overflow-wrap:anywhere}
-.news-archive{margin-top:13px}
-.news-archive summary{cursor:pointer;color:var(--accent);font-size:12px;font-weight:650;width:fit-content}
-.news-archive summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.news-archive .news-list{margin-top:12px}
-.news-collapse-label,.news-archive[open] .news-expand-label{display:none}
-.news-archive[open] .news-collapse-label{display:inline}
-@media(max-width:620px){.recent-news{grid-column:1/-1;margin-top:0}.news-item{grid-template-columns:72px minmax(0,1fr);gap:10px}.news-item time{grid-row:auto;padding-top:2px}}

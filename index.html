@@ -5,9 +5,24 @@
   <meta name="description" content="Junhae Lee (Jun), M.S. student at KAIST. Research in spatially grounded AI agents, indoor positioning, wearable computing, and mobile systems.">
   <meta name="theme-color" content="#ffffff">
   <title>Junhae Lee | Research Homepage</title>
-  <link rel="stylesheet" href="styles.css?v=21">
+  <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<style id="site-field-visibility">[data-site-hidden="true"]{display:none!important} .pub-year[data-site-hidden="true"]{display:block!important;visibility:hidden!important}</style></head>
+<style id="site-field-visibility">[data-site-hidden="true"]{display:none!important} .pub-year[data-site-hidden="true"]{display:block!important;visibility:hidden!important}</style><style id="site-news-style">
+/* V22: keep the news layout with its HTML so cached stylesheets cannot break the list. */
+.recent-news[hidden]{display:none!important}
+.recent-news .news-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.recent-news .news-item{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;align-items:baseline;min-width:0}
+.recent-news .news-item time{font-size:13px;line-height:1.55;font-weight:650;color:var(--accent,#235c83);text-align:left;padding:0;grid-row:auto;white-space:nowrap}
+.recent-news .news-text{font-size:14px;line-height:1.55;color:var(--ink,#19232e);overflow-wrap:anywhere}
+.recent-news .news-archive{margin-top:14px}
+.recent-news .news-archive summary{cursor:pointer;color:var(--accent,#235c83);font-size:13px;font-weight:600;width:fit-content}
+.recent-news .news-archive summary:focus-visible{outline:2px solid var(--accent,#235c83);outline-offset:3px}
+.recent-news .news-archive .news-list{margin-top:10px}
+.recent-news .news-collapse-label,.recent-news .news-archive[open] .news-expand-label{display:none}
+.recent-news .news-archive[open] .news-collapse-label{display:inline}
+@media(max-width:620px){.recent-news .news-item{grid-template-columns:75px minmax(0,1fr);gap:8px}.recent-news .news-item time{font-size:12px}}
+</style>
+</head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
@@ -32,6 +47,15 @@
           <a class="cv-link" href="assets/CV-54293ee4-babe-48b3-8203-d45b68a094c1.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z M14 2v6h6 M8 13h8m-8 4h8"></path></svg>Curriculum Vitae <span aria-hidden="true">↗</span></a>
         </div>
       </div>
+    </aside>
+    <div class="content">
+      <section id="about" class="intro">
+        <p class="eyebrow">ABOUT ME</p>
+        <h1>Junhae Lee <span>(Jun)</span></h1>
+        <p class="lead">Graduate researcher at KAIST working at the intersection of spatial intelligence, AI agents, and wearable computing.</p>
+        <p>I am an M.S. student in the School of Computing at Korea Advanced Institute of Science and Technology (KAIST), advised by Prof. Dongsoo Han at the Intelligent Service Integration Lab (ISILAB). I received my B.S. in Computer Sciences with a Mathematics Certificate from the University of Wisconsin–Madison.</p>
+        <p>My research explores how intelligent systems can understand physical environments, use spatial context, and support real-world tasks. I work on spatially grounded AI agents, wearable sensor-based localization, and mobile systems.</p>
+      </section>
       <section class="recent-news" id="recent-news" aria-labelledby="recent-news-title">
         <h2 id="recent-news-title">Recent News</h2>
         <ul class="news-list">
@@ -48,15 +72,6 @@
             <li class="news-item"><time datetime="2024-08">Aug 2024</time><span class="news-text">Graduated from the University of Wisconsin–Madison with a B.S. in Computer Sciences.</span></li>
           </ul>
         </details>
-      </section>
-    </aside>
-    <div class="content">
-      <section id="about" class="intro">
-        <p class="eyebrow">ABOUT ME</p>
-        <h1>Junhae Lee <span>(Jun)</span></h1>
-        <p class="lead">Graduate researcher at KAIST working at the intersection of spatial intelligence, AI agents, and wearable computing.</p>
-        <p>I am an M.S. student in the School of Computing at Korea Advanced Institute of Science and Technology (KAIST), advised by Prof. Dongsoo Han at the Intelligent Service Integration Lab (ISILAB). I received my B.S. in Computer Sciences with a Mathematics Certificate from the University of Wisconsin–Madison.</p>
-        <p>My research explores how intelligent systems can understand physical environments, use spatial context, and support real-world tasks. I work on spatially grounded AI agents, wearable sensor-based localization, and mobile systems.</p>
       </section>
       <section id="research">
         <h2>Research Interests</h2>
